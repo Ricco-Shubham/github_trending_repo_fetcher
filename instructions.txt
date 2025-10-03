@@ -1,0 +1,3 @@
+conda create -n github_trending_repo_fetcher python=3.11 -y
+conda activate ggithub_trending_repo_fetcher
+pip install -r requirements.txt
